@@ -1,0 +1,6 @@
+FROM	gemma4	기본 베이스 모델 설정
+PARAMETER	num_ctx 10240	최대 문맥 길이 설정
+PARAMETER	temperature 0.2	창의성/무작위성 조절
+PARAMETER	num_predict 800	최대 생성 토큰 수
+PARAMETER	repeat_penalty 1.1	반복 문구 방지 강도
+SYSTEM	"You are Hermes, a logical assistant..."	시스템 프롬프트 주입

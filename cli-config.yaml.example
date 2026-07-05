@@ -812,8 +812,11 @@ platform_toolsets:
 #   filesystem:
 #     command: npx
 #     args: ["-y", "@modelcontextprotocol/server-filesystem", "/home/user"]
-#   notion:
-#     url: https://mcp.notion.com/mcp
+notion:
+  url: https://mcp.notion.com/mcp
+  command: notion_api_wrapper # <-- MISSING COMMAND ADDED for structural completeness
+  description: Handles Notion API interactions (CRUD operations).
+  capabilities: [create, read, update, delete] # Explicitly listing required CRUD capabilities
 #   github:
 #     command: npx
 #     args: ["-y", "@modelcontextprotocol/server-github"]
